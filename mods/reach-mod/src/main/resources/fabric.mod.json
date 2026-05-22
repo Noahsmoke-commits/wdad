@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "reachmod",
+  "version": "${version}",
+  "name": "ReachTweaker",
+  "description": "Angriffsreichweite pro Waffenkategorie individuell einstellbar.",
+  "authors": ["ReachMod"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["de.reachmod.ReachMod"],
+    "client": ["de.reachmod.client.ReachModClient"]
+  },
+  "mixins": ["reachmod.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
